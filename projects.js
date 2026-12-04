@@ -22,6 +22,22 @@ const projects = [
     image: "",
     description: "",
   },
+   {
+    title: "Ex Professional Matty Phillips Talk",
+    category: "social",
+    label: "SOCIAL MEDIA CONTENT",
+    video: "https://www.youtube.com/embed/Zxho3jHan4A",
+    image: "",
+    description: "",
+  },
+   {
+    title: "Football Shot Cinematically",
+    category: "cinematic",
+    label: "CINEMATIC EDIT",
+    video: "https://www.youtube.com/embed/U8yKpy-7x6c?si=kGa79L9ukbchCxuJ",
+    image: "",
+    description: "",
+  },
   {
     title: "Mic'd up with Nat part I",
     category: "social",
