@@ -95,6 +95,14 @@ const projects = [
     description: "",
   },
   {
+    title: "Go Outside Short Film/Edit",
+    category: "travel",
+    label: "TRAVEL",
+    video: "https://www.youtube.com/embed/319U8xU9Pu4?si=kkhKX-GdNTgpszRS"  ,
+    image: "",
+    description: "",
+  },
+  {
     title: "Spider-Man Brand New Day Edit I",
     category: "Movie/Game Edits",
     label: "EDITS",
