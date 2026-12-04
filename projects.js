@@ -112,8 +112,8 @@ const projects = [
   },
   {
     title: "Go Outside Short Film/Edit",
-    category: "travel",
-    label: "TRAVEL",
+    category: "Short Film",
+    label: "SHORT FILM",
     video: "https://www.youtube.com/embed/319U8xU9Pu4?si=kkhKX-GdNTgpszRS"  ,
     image: "",
     description: "",
