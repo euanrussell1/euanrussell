@@ -221,7 +221,15 @@ const projects = [
     video: "https://www.youtube.com/embed/yfccWqqK8qk?si=o3j4vjgrCTuRT710",
     image: "",
     description: "",
-  },   
+  },  
+    {
+    title: "Fortnite Montage - Valentines Day",
+    category: "Esports",
+    label: "ESPORTS",
+    video: "https://www.youtube.com/embed/YF7SV0tPFVQ?si=M__72NsHwoHSGCED",
+    image: "",
+    description: "",
+  }, 
    {
     title: "Fortnite Montage - Less Than Friends",
     category: "Esports",
