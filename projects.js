@@ -199,7 +199,7 @@ const projects = [
     description: "",
   }, 
  {
-    title: "Fortnite Esports Montage",
+    title: "Fortnite Esports Montage - Goosebumps",
     category: "Esports",
     label: "ESPORTS",
     video: "https://www.youtube.com/embed/X_t_bvuKAu8?si=jkiNh5G2GcKJtsCC",
@@ -214,6 +214,14 @@ const projects = [
     image: "",
     description: "",
   }, 
+  {
+    title: "Fortnite Montage - Nocturne",
+    category: "Esports",
+    label: "ESPORTS",
+    video: "https://www.youtube.com/embed/yfccWqqK8qk?si=o3j4vjgrCTuRT710",
+    image: "",
+    description: "",
+  },   
    {
     title: "Fortnite Montage - Less Than Friends",
     category: "Esports",
