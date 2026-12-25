@@ -182,4 +182,12 @@ const projects = [
     image: "",
     description: "",
   } 
+ {
+    title: "Fortnite Esports Montage",
+    category: "Gaming/Esports",
+    label: "Esports",
+    video: "https://www.youtube.com/embed/X_t_bvuKAu8?si=jkiNh5G2GcKJtsCC",
+    image: "",
+    description: "",
+  } 
 ];
