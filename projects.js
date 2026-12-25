@@ -173,5 +173,13 @@ const projects = [
     video: "https://www.youtube.com/embed/PzmERtpAEsU?si=Gudp5S8-YLH0JuNz",
     image: "",
     description: "",
-  }
+  } 
+    {
+    title: "Valorant Esports Edit",
+    category: "Gaming/Esports",
+    label: "Esports",
+    video: "https://www.youtube.com/embed/DZB9gYWDhtM?si=XaYnLvrBUcC8kUvi",
+    image: "",
+    description: "",
+  } 
 ];
