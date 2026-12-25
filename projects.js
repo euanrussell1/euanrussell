@@ -173,19 +173,19 @@ const projects = [
     video: "https://www.youtube.com/embed/PzmERtpAEsU?si=Gudp5S8-YLH0JuNz",
     image: "",
     description: "",
-  } 
+  },
     {
     title: "Valorant Esports Edit",
-    category: "Gaming/Esports",
-    label: "Esports",
+    category: "Esports",
+    label: "ESPORTS",
     video: "https://www.youtube.com/embed/DZB9gYWDhtM?si=XaYnLvrBUcC8kUvi",
     image: "",
     description: "",
-  } 
+  }, 
  {
     title: "Fortnite Esports Montage",
-    category: "Gaming/Esports",
-    label: "Esports",
+    category: "Esports",
+    label: "ESPORTS",
     video: "https://www.youtube.com/embed/X_t_bvuKAu8?si=jkiNh5G2GcKJtsCC",
     image: "",
     description: "",
